@@ -132,7 +132,6 @@
 	git
 	flatpak
 	btop
-	spotify
 	opencode-desktop
   ];
 
