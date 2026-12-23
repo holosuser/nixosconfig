@@ -45,6 +45,13 @@
   # Nix-LD
   programs.nix-ld.enable = true;
 
+  # Remove old-builds
+  nix.gc = {
+  	automatic = true;
+  	dates = "weekly";
+  	options = "--delete-older-than 30d";
+  };
+
   # Select internationalisation properties.
   i18n.defaultLocale = "en_US.UTF-8";
   i18n.supportedLocales = [
