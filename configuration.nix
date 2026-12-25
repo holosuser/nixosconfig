@@ -136,6 +136,9 @@
 	flatpak
 	btop
 	opencode-desktop
+  	mesa
+	vulkan-loader
+	vulkan-tools
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
