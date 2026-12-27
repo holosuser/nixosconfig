@@ -117,8 +117,9 @@
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
   environment.systemPackages = with pkgs; [
-	micro # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
+	micro
 	wget
+	dbus
 	fastfetch
 	firefox
 	doas
@@ -139,6 +140,7 @@
   	mesa
 	vulkan-loader
 	vulkan-tools
+	hyfetch
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
