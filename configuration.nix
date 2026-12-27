@@ -120,6 +120,7 @@
 	micro
 	wget
 	dbus
+	pkg-config
 	fastfetch
 	firefox
 	doas
@@ -141,6 +142,7 @@
 	vulkan-loader
 	vulkan-tools
 	hyfetch
+	zoom-us
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
