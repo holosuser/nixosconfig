@@ -41,6 +41,12 @@
   # Nix-LD
   programs.nix-ld.enable = true;
 
+  # Appimage
+  programs.appimage = {
+    enable = true;
+    binfmt = true;
+  };
+
   # Remove old-builds
   nix.gc = {
   	automatic = true;
