@@ -90,6 +90,12 @@
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
 
+  # Vulkan
+  hardware.graphics = {
+	enable = true;
+	enable32Bit = true;
+  };
+
   # Configure keymap in X11
   # services.xserver.xkb.layout = "us";
   # services.xserver.xkb.options = "eurosign:e,caps:escape";
